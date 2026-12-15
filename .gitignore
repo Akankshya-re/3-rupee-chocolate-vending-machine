@@ -1,0 +1,13 @@
+INCA_libs/
+xcelium.d/
+worklib/
+*.shm/
+*.trn
+*.dsn
+*.log
+*.history
+*.key
+*.lock
+*.tmp
+*.bak
+.DS_Store
