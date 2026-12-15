@@ -1,2 +1,2 @@
 # 3-rupee-chocolate-vending-machine-
-Designed and functionally verified a Verilog HDL-based vending machine using Cadence Virtuoso
+Designed and functionally verified a Verilog HDL-based vending machine using Cadence Xcelium through compilation, elaboration, and waveform-based simulation. Performed RTL synthesis and technology mapping using Cadence Genus with a 90 nm standard-cell library, generating gate-level netlists and synthesis reports. Prepared SDC timing constraints and configured Cadence Innovus with MMMC analysis views, standard-cell libraries, LEF, and RC technology files for physical design implementation.
